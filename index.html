@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <h1>User data</h1><hr>
+  <h3>!!!Please, input only the correct information. As any error can't be corrected in the future!!!</h3><hr><br>
+  <form action="index.php" method="post" enctype="multipart/form-data">
+    <label for="username">Enter username: </label>
+    <input type="text" placeholder="Ridwan11" id="username" minlength="4" maxlength="12" required><br>
+
+    <label for="password">Enter password: </label>
+    <input type="password" id="password" required minlength="6"><br>
+
+    <label for="email">Enter email: </label>
+    <input type="email" id="email" placeholder="example@gmail.com" required><br>
+
+    <label for="phone number">Enter phone number: </label>
+    <input type="tel" id="phone number" required placeholder="123-456-789-00" pattern="[0-9]{3}-[0-9]{3}-[0-9]{3}-[0-9]{2}"><br>
+
+    <label for="birthday">Enter birthday: </label>
+    <input type="date" id="birthday" required ><br>
+
+    <label for="quantity">Quantity required: </label>
+    <input type="number" id="quantity" required min="0" max="999" value="100"><br>
+
+    <label for="Title"> Title: (Optional)</label>
+
+    <label for="Mr.">Mr. </label>
+    <input type="radio" id="Mr." value="Mr." name="title">
+    <label for="Mrs.">Mrs. </label>
+    <input type="radio" id="Mrs." value="Mrs." name="title"><br>
+
+    <label for="Payment">Payment method: </label>
+    <select>
+      <option value="visa">Visa</option>
+      <option value="verve">Verve</option>
+      <option value="mastercard">Mastercard</option>
+    </select><br>
+
+    <label for="correct">Are you sure the above information is correct? </label>
+    <input type="checkbox" id="correct" required><br>
+
+    <label for="file">Upload your ID document: (max:4mb) </label>
+    <input type="file" ><br>
+
+    <label for="comment">What is your main goal: </label>
+    <textarea id="comment" rows="3" column="25"></textarea><br>
+
+    <br><input type="submit">
+    <input type="reset">
+
+  </form>
+  
+</body>
+</html>
